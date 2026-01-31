@@ -1,9 +1,3 @@
-<!Doctype Html>
-
-<head>
-    <title>PHP First try</title>
-</head>
-<body>
     <?php 
     $language = "PHP programming";
     
@@ -149,12 +143,48 @@
     // FUNCTION 
     echo "<br>*Function* <br>";
     function bye ($name){
-        echo "BYE {$name}";
+        echo "BYE {$name} <br> ";
     }
     bye("EVERYONE!");
 
-    ?>
 
+    // Variable checking functions
+    $name = "edgar";
+    var_dump(is_string($name) ? "{$name} - string" : "Nah");
+    echo "<br>";
+    
+    //check if variable exist using (isset).
+    var_dump(isset($name));
+    echo "<br>";
+    
+    // using if-else
+    if(isset($name)){
+        echo "variable exist!";
+    }else{
+        echo "variable not exist!";
+    }
+    echo "<br>";
+   
+    //using ternary operator
+    echo isset($country) 
+    ? "exist variable! <br>" 
+    : "variable  not exist! <br>"
+    ;
+
+
+    var_dump(isset($country));
+    echo "<br>";
+    //OUTPUT : FALSE 
+    //
+
+    
+    ?>
+<!Doctype Html>
+
+<head>
+    <title>PHP First try</title>
+</head>
+<body>
 
 </body>
 </html>
